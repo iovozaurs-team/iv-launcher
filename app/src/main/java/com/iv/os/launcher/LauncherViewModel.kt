@@ -1,8 +1,5 @@
 package com.iv.os.launcher
 
-import android.graphics.Canvas
-import android.graphics.drawable.AdaptiveIconDrawable
-import android.graphics.drawable.Drawable
 import android.app.Application
 import android.content.BroadcastReceiver
 import android.content.ComponentName
