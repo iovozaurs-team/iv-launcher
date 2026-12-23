@@ -12,7 +12,7 @@ import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.ImageDecoder
-import android.graphics.drawable.Drawable
+import android.graphics.drawable.AdaptiveIconDrawable
 import android.net.Uri
 import android.provider.MediaStore
 import android.provider.OpenableColumns
